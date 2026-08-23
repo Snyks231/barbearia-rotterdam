@@ -1,0 +1,6 @@
+{
+  "name": "BARBEARIA ROTTERDAM",
+  "description": "Sistema completo de agendamento e gestão para a Barbearia Rotterdam com persistência no banco de dados, regras de negócio no backend, prevenção contra dupla reserva e painel administrativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
